@@ -1,4 +1,13 @@
 console.log('Train started!');
+/* Project Standards:
+ - Logging Standards --> Controller'dagi har bir method'ni log qilamiz
+ - Naming Standards:
+    function, method, variable => CAMEL CASE    goHome
+    class => PASCAL                             MemberService
+    folder => KEBAB
+    css => SNAKE                                button_style
+ - Error handling
+*/
 
 // ******** N-TASK ********
 // Shunday function yozing, u string qabul qilsin va string palindrom yani togri oqilganda ham, orqasidan oqilganda ham bir hil oqiladigan soz ekanligini aniqlab boolean qiymat qaytarsin. MASALAN: palindromCheck("dad") return true; palindromCheck("son") return false.
