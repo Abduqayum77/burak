@@ -9,6 +9,12 @@ console.log('Train started!');
  - Error handling
 */
 
+/*
+ Tradinional API
+ Rest API
+ Graph API
+*/
+
 // ******** N-TASK ********
 // Shunday function yozing, u string qabul qilsin va string palindrom yani togri oqilganda ham, orqasidan oqilganda ham bir hil oqiladigan soz ekanligini aniqlab boolean qiymat qaytarsin. MASALAN: palindromCheck("dad") return true; palindromCheck("son") return false.
 
