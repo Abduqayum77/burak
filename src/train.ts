@@ -1,4 +1,19 @@
 console.log('Train started!');
+
+// ******** O-TASK ********
+// Shunday function yozing, u har xil valuelardan iborat array qabul qilsin va array ichidagi sonlar yigindisini hisoblab chiqqan javobni qaytarsin. MASALAN: calculateSumOfNumbers([10, "10", {son: 10}, true, 35]) return 45.
+
+function calculateSumOfNumbers(numbers: any[]): number {
+    return numbers.reduce(function (calculateTotal, number) {
+        if (typeof number === 'number') {
+            return calculateTotal + number;
+        }
+        return calculateTotal;
+    }, 0);
+}
+
+console.log(calculateSumOfNumbers([10, '10', { son: 10 }, true, 35]));
+
 /* Project Standards:
  - Logging Standards --> Controller'dagi har bir method'ni log qilamiz
  - Naming Standards:
@@ -18,18 +33,18 @@ console.log('Train started!');
 // ******** N-TASK ********
 // Shunday function yozing, u string qabul qilsin va string palindrom yani togri oqilganda ham, orqasidan oqilganda ham bir hil oqiladigan soz ekanligini aniqlab boolean qiymat qaytarsin. MASALAN: palindromCheck("dad") return true; palindromCheck("son") return false.
 
-function palindromCheck(word: string): boolean {
-    const reversedWord = word.split('').reverse().join('');
-    console.log(reversedWord);
+// function palindromCheck(word: string): boolean {
+//     const reversedWord = word.split('').reverse().join('');
+//     console.log(reversedWord);
 
-    if (word === reversedWord) {
-        return true;
-    } else {
-        return false;
-    }
-}
+//     if (word === reversedWord) {
+//         return true;
+//     } else {
+//         return false;
+//     }
+// }
 
-console.log(palindromCheck('dad'));
+// console.log(palindromCheck('dad'));
 
 // ******** M-TASK ********
 // Shunday function yozing, u raqamlardan tashkil topgan array qabul qilsin va array ichidagi har bir raqam uchun raqamni ozi va hamda osha raqamni kvadratidan tashkil topgan object hosil qilib, hosil bolgan objectlarni array ichida qaytarsin. MASALAN: getSquareNumbers([1, 2, 3]) return [{number: 1, square: 1}, {number: 2, square: 4}, {number: 3, square: 9}].
