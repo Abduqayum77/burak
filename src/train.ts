@@ -1,18 +1,27 @@
 console.log('Train started!');
 
+// ******** P-TASK ********
+// Shunday function yozing, u object qabul qilsin va arrayni object arrayga otkazib arrayni qaytarsin. MASALAN: objectToArray({a: 10, b: 20}) return [["a", 10], ["b", 20]].
+
+function objectToArray(a: object): [string, unknown][] {
+    return Object.entries(a);
+}
+
+console.log(objectToArray({ a: 10, b: 20 }));
+
 // ******** O-TASK ********
 // Shunday function yozing, u har xil valuelardan iborat array qabul qilsin va array ichidagi sonlar yigindisini hisoblab chiqqan javobni qaytarsin. MASALAN: calculateSumOfNumbers([10, "10", {son: 10}, true, 35]) return 45.
 
-function calculateSumOfNumbers(numbers: any[]): number {
-    return numbers.reduce(function (calculateTotal, number) {
-        if (typeof number === 'number') {
-            return calculateTotal + number;
-        }
-        return calculateTotal;
-    }, 0);
-}
+// function calculateSumOfNumbers(numbers: any[]): number {
+//     return numbers.reduce(function (calculateTotal, number) {
+//         if (typeof number === 'number') {
+//             return calculateTotal + number;
+//         }
+//         return calculateTotal;
+//     }, 0);
+// }
 
-console.log(calculateSumOfNumbers([10, '10', { son: 10 }, true, 35]));
+// console.log(calculateSumOfNumbers([10, '10', { son: 10 }, true, 35]));
 
 /* Project Standards:
  - Logging Standards --> Controller'dagi har bir method'ni log qilamiz
