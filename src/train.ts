@@ -1,5 +1,18 @@
 console.log('Train started!');
 
+// ******** Q-TASK ********
+// Shunday function yozing, u 2 ta parametrgga ega bolib birinchisi object, ikkinchisi string. Agar string parametr objectni propertysi bolsa true bolmasa false qaytarsin. MASALAN: hasProperty({name: "BMW", model: "M3"}, "model") return true; hasProperty({name: "BMW", model: "M3"}, "year") return false.
+function hasProperty(a: object, key: string): boolean {
+    // return key in a;
+
+    const objectKeys = Object.keys(a);
+    console.log(objectKeys);
+
+    return objectKeys.includes(key);
+}
+
+console.log(hasProperty({ name: 'BMW', model: 'M3' }, 'model'));
+
 /*
  Traditional Frontend Development => BSSR (Admin) => EJS
  Modern Frontend Development      => SPA (Users' application)  => REACT
@@ -8,11 +21,11 @@ console.log('Train started!');
 // ******** P-TASK ********
 // Shunday function yozing, u object qabul qilsin va arrayni object arrayga otkazib arrayni qaytarsin. MASALAN: objectToArray({a: 10, b: 20}) return [["a", 10], ["b", 20]].
 
-function objectToArray(a: object): [string, unknown][] {
-    return Object.entries(a);
-}
+// function objectToArray(a: object): [string, unknown][] {
+//     return Object.entries(a);
+// }
 
-console.log(objectToArray({ a: 10, b: 20 }));
+// console.log(objectToArray({ a: 10, b: 20 }));
 
 // ******** O-TASK ********
 // Shunday function yozing, u har xil valuelardan iborat array qabul qilsin va array ichidagi sonlar yigindisini hisoblab chiqqan javobni qaytarsin. MASALAN: calculateSumOfNumbers([10, "10", {son: 10}, true, 35]) return 45.
