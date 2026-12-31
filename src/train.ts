@@ -1,5 +1,10 @@
 console.log('Train started!');
 
+/*
+ Traditional Frontend Development => BSSR (Admin) => EJS
+ Modern Frontend Development      => SPA (Users' application)  => REACT
+ */
+
 // ******** P-TASK ********
 // Shunday function yozing, u object qabul qilsin va arrayni object arrayga otkazib arrayni qaytarsin. MASALAN: objectToArray({a: 10, b: 20}) return [["a", 10], ["b", 20]].
 

@@ -21,6 +21,6 @@ app.set('view engine', 'ejs');
 /** 4-ROUTERS **/
 
 app.use('/admin', routerAdmin); // BSSR: EJS
-app.use('/', router); // SPA  (Single Page Application): REACT     // Middleware Design Pattern.
+app.use('/', router); // SPA  (Single Page Application): REACT // Middleware Design Pattern.
 
 export default app; // module.exports = app;
