@@ -11,6 +11,7 @@ routerAdmin
     .get('/signup', restaunrantController.getSignup)
     .post('/signup', restaunrantController.processSignup);
 
+routerAdmin.get('/logout', restaunrantController.logout);
 routerAdmin.get('/check-me', restaunrantController.CheckAuthSession);
 
 /** Product */

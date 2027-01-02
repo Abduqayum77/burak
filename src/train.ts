@@ -1,5 +1,10 @@
 console.log('Train started!');
 
+/*
+    request join,
+    self destroy,
+*/
+
 // ******** Q-TASK ********
 // Shunday function yozing, u 2 ta parametrgga ega bolib birinchisi object, ikkinchisi string. Agar string parametr objectni propertysi bolsa true bolmasa false qaytarsin. MASALAN: hasProperty({name: "BMW", model: "M3"}, "model") return true; hasProperty({name: "BMW", model: "M3"}, "year") return false.
 function hasProperty(a: object, key: string): boolean {
@@ -16,7 +21,7 @@ console.log(hasProperty({ name: 'BMW', model: 'M3' }, 'model'));
 /*
  Traditional Frontend Development => BSSR (Admin) => EJS
  Modern Frontend Development      => SPA (Users' application)  => REACT
- */
+*/
 
 // ******** P-TASK ********
 // Shunday function yozing, u object qabul qilsin va arrayni object arrayga otkazib arrayni qaytarsin. MASALAN: objectToArray({a: 10, b: 20}) return [["a", 10], ["b", 20]].
